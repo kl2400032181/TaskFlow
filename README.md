@@ -237,6 +237,20 @@ For both resource types, validation errors return `400`; resource lookups use
 generic `500` message. Successful deletes return `204` with no response body.
 The JSON request body limit is 10 KB.
 
+## Code0 usage and AI-assisted review
+
+GitHub Copilot Chat was used primarily during development. The Code0 VS Code extension was subsequently used with GitHub Copilot selected as its AI provider to review the completed TaskFlow project.
+
+The following review activities were performed using Code0:
+
+1. **Architecture analysis:** Reviewed the frontend structure, authentication flow, backend organization, API routes, and data models.
+2. **Backend security review:** Examined authentication, JWT handling, password security, request validation, and project/task ownership checks.
+3. **API validation and test coverage review:** Reviewed existing backend integration tests, validation scenarios, and missing test cases.
+4. **Frontend quality review:** Examined authentication state handling, API error handling, routing, accessibility, and responsive UI behavior.
+5. **Final testing and verification review:** Reviewed existing test scripts, build and lint configuration, documented test results, untested workflows, and a prioritized manual testing checklist.
+
+Code0 findings were treated as review recommendations, not automatically accepted as confirmed bugs. Suggested issues requiring runtime verification were identified separately. No claim is made that every recommendation was implemented or that additional tests were executed as part of these reviews.
+
 ## Authentication and ownership
 
 - Passwords are hashed with bcrypt before storage. Password fields are excluded
