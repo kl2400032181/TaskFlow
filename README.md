@@ -286,7 +286,16 @@ The JSON request body limit is 10 KB.
 Screenshots will be added after capture. The placeholders below intentionally
 do not refer to image files yet.
 
-- **Login and registration:** _Screenshot placeholder — to be captured._
-- **Dashboard:** _Screenshot placeholder — to be captured._
-- **Projects and project tasks:** _Screenshot placeholder — to be captured._
-- **Responsive/mobile layout:** _Screenshot placeholder — to be captured._
+- **Login and registration:**
+-  <img width="1851" height="1122" alt="image" src="https://github.com/user-attachments/assets/a5058181-9ae0-4ccd-92d0-5aa32abde7f2" />
+
+- **Dashboard:** 
+- <img width="1907" height="1147" alt="image" src="https://github.com/user-attachments/assets/11eacc1e-8e47-4e44-b52f-f2a010427f3d" />
+
+- **Projects and project tasks:** 
+- <img width="1912" height="1142" alt="image" src="https://github.com/user-attachments/assets/9e8234cb-1d5f-43e7-91b7-97a9a337abfa" />
+
+- **Responsive/mobile layout:** 
+- <img width="497" height="983" alt="image" src="https://github.com/user-attachments/assets/e80674a8-65ff-4a63-9236-4a185ac351dc" />
+
+- 
