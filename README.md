@@ -297,8 +297,7 @@ Code0 findings were treated as review recommendations, not automatically accepte
 
 ## Screenshots
 The following screenshots show selected application screens captured during manual testing.
-Screenshots will be added after capture. The placeholders below intentionally
-do not refer to image files yet.
+
 
 - **Login and registration:**
 -  <img width="1851" height="1122" alt="image" src="https://github.com/user-attachments/assets/a5058181-9ae0-4ccd-92d0-5aa32abde7f2" />
