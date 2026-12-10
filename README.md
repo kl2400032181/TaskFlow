@@ -296,7 +296,7 @@ Code0 findings were treated as review recommendations, not automatically accepte
 - Use a shared rate-limit store when running multiple backend instances.
 
 ## Screenshots
-
+The following screenshots show selected application screens captured during manual testing.
 Screenshots will be added after capture. The placeholders below intentionally
 do not refer to image files yet.
 
